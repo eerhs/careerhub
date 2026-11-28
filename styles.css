@@ -2035,29 +2035,7 @@ h3 {
 }
 
 @media(max-width:800px) {
-  .sidebar {
-    width: 65px;
-    padding: 20px 9px;
-  }
-  .brand {
-    margin: 0 auto 30px;
-  }
-  .brand>span:last-child,.school-chip,.nav-label,.nav-item:not(.active)::after,.nav-item {
-    font-size: 0;
-  }
-  .nav-item {
-    justify-content: center;
-    padding: 12px 5px;
-  }
-  .nav-icon {
-    font-size: 20px;
-  }
-  .nav-count,.external,.sidebar-bottom {
-    display: none;
-  }
   .main-area {
-    margin-left: 65px;
-    width: calc(100% - 65px);
     padding: 0 17px;
   }
   .topbar {
@@ -2125,6 +2103,27 @@ h3 {
 }
 
 @media(max-width:560px) {
+  .sidebar {
+    width: 65px;
+    padding: 20px 9px;
+  }
+  .school-chip,.nav-label,.sidebar-bottom {
+    display: none;
+  }
+  .nav-item {
+    justify-content: center;
+    padding: 12px 5px;
+  }
+  .nav-icon {
+    font-size: 20px;
+  }
+  .nav-count,.external {
+    display: none;
+  }
+  .main-area {
+    margin-left: 65px;
+    width: calc(100% - 65px);
+  }
   h1 {
     font-size: 25px;
   }
@@ -3334,7 +3333,7 @@ textarea[class] {
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 560px) {
   .nav-item {
     font-size: 0;
   }
